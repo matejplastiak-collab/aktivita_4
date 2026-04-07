@@ -1,0 +1,27 @@
+{
+  "text_banner": {
+    "banner1.jpg": {
+      "url": "https://www.pexels.com/photo/exterior-of-a-house-20336639/?"
+    },
+    "banner2.jpg": {
+      "url": "https://www.pexels.com/photo/photo-of-a-house-exterior-7587882/"
+    },
+    "banner3.jpg": {
+      "url": "https://www.pexels.com/photo/photo-of-a-home-exterior-7578862/"
+    }
+  },
+  "domy": {
+    "dom1": {
+      "cislo_domu": "9",
+      "strecha": "cervena"
+    },
+    "dom2": {
+      "cislo_domu": "12",
+      "strecha": "plochá"
+    },
+    "dom3": {
+      "cislo_domu": "15",
+      "strecha": "hneda"
+    }
+  }
+}
